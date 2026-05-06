@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小胡的个人空间 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html"><i class="fas fa-sun"></i> 小胡的空间</a></h1>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> 关于我</a></li>
+                <li><a href="content.html"><i class="fas fa-home"></i> 我的家乡</a></li>
+                <li><a href="contact.html"><i class="fas fa-comments"></i> 留言板</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 首页欢迎区域 -->
+    <div class="welcome-hero">
+        <div class="container">
+            <div class="welcome-content">
+                <div class="welcome-text">
+                    <h1>欢迎来到<span class="highlight">小胡的个人空间</span></h1>
+                    <p class="welcome-subtitle">一个让你了解我的地方</p>
+                    <p class="welcome-description">
+                        你好！我是小胡，一名热爱生活的大学生。<br>
+                        在这里，你可以了解我的故事、探索我的兴趣爱好、<br>
+                        感受我的家乡风情，并与我交流分享。
+                    </p>
+                    <div class="welcome-stats">
+                        <div class="stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">玩过的游戏</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">兴趣爱好</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">快乐时光</div>
+                        </div>
+                    </div>
+                    <div class="welcome-actions">
+                        <a href="about.html" class="btn btn-primary">
+                            <i class="fas fa-user"></i> 了解我
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-comments"></i> 联系我
+                        </a>
+                    </div>
+                </div>
+                <div class="welcome-image">
+                    <div class="image-frame">
+                        <img src="images/小胡的自画像.jpg" alt="小胡的个人照片">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 快速导航 -->
+    <div class="quick-nav">
+        <div class="container">
+            <h2 class="section-title">快速导航</h2>
+            <div class="nav-cards">
+                <a href="about.html" class="nav-card">
+                    <div class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>关于我</h3>
+                    <p>了解我的个人信息、兴趣爱好和成长故事</p>
+                    <span class="nav-arrow">→</span>
+                </a>
+                
+                <a href="content.html" class="nav-card">
+                    <div class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>我的家乡</h3>
+                    <p>探索我美丽的家乡，感受多彩贵州的魅力</p>
+                    <span class="nav-arrow">→</span>
+                </a>
+                
+                <a href="contact.html" class="nav-card">
+                    <div class="nav-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>留言板</h3>
+                    <p>与我交流分享，留下你的宝贵意见</p>
+                    <span class="nav-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 个性宣言 -->
+    <div class="personal-statement">
+        <div class="container">
+            <div class="statement-content">
+                <div class="statement-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <div class="statement-text">
+                    <h2>个性宣言</h2>
+                    <p class="quote">"牛逼，又活一天"</p>
+                    <p class="author">—— 小胡</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 小胡的个人空间. 保留所有权利.</p>
+            <ul class="social-links">
+                <li><a href="#"><i class="fab fa-weibo"></i></a></li>
+                <li><a href="#"><i class="fab fa-github"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // 移动端菜单切换
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

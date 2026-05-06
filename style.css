@@ -1,0 +1,1282 @@
+/* 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fffdf7;
+    color: #5a4a42;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* 导航栏样式 */
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-radius: 0 0 20px 20px;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h1 a {
+    text-decoration: none;
+    color: #ff9800;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+}
+
+.nav li {
+    margin-left: 25px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #5a4a42;
+    font-weight: 500;
+    transition: all 0.3s;
+    padding: 8px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav a:hover, .nav a.active {
+    background-color: #fff9c4;
+    color: #ff9800;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 24px;
+    color: #ff9800;
+    cursor: pointer;
+}
+
+/* 首页欢迎区域 */
+.welcome-hero {
+    background: linear-gradient(135deg, #fff9c4 0%, #ffecb3 100%);
+    padding: 100px 0;
+    border-radius: 0 0 30px 30px;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.welcome-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #5a4a42;
+    line-height: 1.2;
+}
+
+.welcome-text .highlight {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.welcome-subtitle {
+    font-size: 24px;
+    color: #ff9800;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.welcome-description {
+    font-size: 18px;
+    color: #7a6a62;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.welcome-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff9800;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #7a6a62;
+}
+
+.welcome-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    background: #ffc107;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+}
+
+.btn-primary:hover {
+    background: #ffb300;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+}
+
+.btn-secondary {
+    background: white;
+    color: #ff9800;
+    padding: 15px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+    border: 2px solid #ffecb3;
+}
+
+.btn-secondary:hover {
+    background: #fff9c4;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.2);
+}
+
+/* 欢迎图片区域 */
+.welcome-image {
+    flex: 0 0 400px;
+}
+
+.image-frame {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(255, 193, 7, 0.3);
+    border: 8px solid white;
+}
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.image-frame:hover img {
+    transform: scale(1.05);
+}
+
+.image-decoration {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: #ffc107;
+    border-radius: 50%;
+    opacity: 0.3;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* 快速导航 */
+.quick-nav {
+    padding: 80px 0;
+    background: white;
+}
+
+.nav-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.nav-card {
+    background: #fffdf7;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: inherit;
+    width: 300px;
+    text-align: center;
+    border: 2px solid #ffecb3;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.nav-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(255, 193, 7, 0.2);
+    background: white;
+}
+
+.nav-icon {
+    width: 80px;
+    height: 80px;
+    background: #fff9c4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: #ff9800;
+    font-size: 30px;
+}
+
+.nav-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #5a4a42;
+}
+
+.nav-card p {
+    color: #7a6a62;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.nav-arrow {
+    color: #ff9800;
+    font-size: 20px;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.nav-card:hover .nav-arrow {
+    transform: translateX(5px);
+}
+
+/* 个性宣言 */
+.personal-statement {
+    background: linear-gradient(135deg, #fff9c4 0%, #ffecb3 100%);
+    padding: 60px 0;
+    border-radius: 30px;
+    margin: 60px 0;
+}
+
+.statement-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.statement-icon {
+    flex: 0 0 80px;
+    font-size: 40px;
+    color: #ff9800;
+}
+
+.statement-text {
+    flex: 1;
+}
+
+.statement-text h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #5a4a42;
+}
+
+.quote {
+    font-size: 20px;
+    color: #7a6a62;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.author {
+    font-size: 16px;
+    color: #ff9800;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .welcome-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .welcome-text h1 {
+        font-size: 36px;
+    }
+    
+    .welcome-image {
+        flex: none;
+    }
+    
+    .image-frame {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .welcome-stats {
+        justify-content: center;
+    }
+    
+    .welcome-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .nav-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-card {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .statement-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+/* 关于我页面样式 */
+.about-section {
+    padding: 60px 0;
+}
+
+.about-content {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.about-text {
+    flex: 1;
+}
+
+/* 信息卡片样式 */
+.info-card, .evaluation-card, .hobbies-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+    margin-bottom: 30px;
+}
+
+.info-card h2, .evaluation-card h2, .hobbies-card h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #5a4a42;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #ffecb3;
+    padding-bottom: 10px;
+}
+
+/* 个人信息表格 */
+.personal-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px dashed #ffecb3;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    width: 100px;
+    font-weight: 600;
+    color: #5a4a42;
+    font-size: 14px;
+}
+
+.info-value {
+    flex: 1;
+    color: #7a6a62;
+    font-size: 14px;
+}
+
+.info-row.motto {
+    background: #fff9c4;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    border: none;
+}
+
+.info-row.motto .info-value {
+    font-style: italic;
+    color: #ff9800;
+    font-weight: 500;
+}
+
+/* 自我评价样式 */
+.evaluation-content p {
+    color: #7a6a62;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.evaluation-points {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.point-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #7a6a62;
+    font-size: 14px;
+}
+
+.point-item i {
+    color: #ffc107;
+    font-size: 16px;
+}
+
+/* 爱好卡片样式 */
+.hobbies-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.hobby-category h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #5a4a42;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hobby-category h3 i {
+    color: #ff9800;
+}
+
+.hobby-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hobby-tag {
+    background: #fff9c4;
+    color: #ff9800;
+    padding: 6px 15px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1px solid #ffecb3;
+    transition: all 0.3s;
+}
+
+.hobby-tag:hover {
+    background: #ffc107;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* 右侧图片区域 */
+.about-image {
+    flex: 0 0 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 193, 7, 0.2);
+}
+
+/* 个性标签 */
+.personality-tags {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.personality-tags h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #5a4a42;
+    text-align: center;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.personality-tag {
+    background: linear-gradient(135deg, #ffc107, #ff9800);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(255, 193, 7, 0.3);
+}
+
+/* 每日一句 */
+.daily-quote {
+    background: linear-gradient(135deg, #fff9c4, #ffecb3);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.daily-quote h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #5a4a42;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.daily-quote p {
+    color: #7a6a62;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.quote-date {
+    color: #ff9800;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .about-image {
+        order: -1;
+        flex: none;
+        width: 100%;
+    }
+    
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .info-label {
+        width: 100%;
+    }
+    
+    .hobby-items {
+        justify-content: center;
+    }
+    
+    .tags-container {
+        justify-content: center;
+    }
+}
+/* 家乡页面样式 */
+.hometown-section {
+    padding: 60px 0;
+}
+
+.hometown-content {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* 家乡概览 */
+.hometown-overview {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.hometown-image {
+    flex: 0 0 300px;
+}
+
+.hometown-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.hometown-info {
+    flex: 1;
+}
+
+.hometown-info h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #5a4a42;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.basic-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px dashed #ffecb3;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item i {
+    width: 30px;
+    height: 30px;
+    background: #fff9c4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9800;
+    font-size: 14px;
+}
+
+.info-item strong {
+    color: #5a4a42;
+    font-weight: 600;
+}
+
+.info-item span {
+    color: #7a6a62;
+}
+
+/* 特色网格 */
+.hometown-features {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.features-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: #fffdf7;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 250px;
+    border: 2px solid #ffecb3;
+    transition: all 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 193, 7, 0.2);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    background: #fff9c4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: #ff9800;
+    font-size: 24px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #5a4a42;
+}
+
+.feature-card p {
+    color: #7a6a62;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 美食部分 */
+.food-section {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.food-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.food-item {
+    background: #fffdf7;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+    border: 2px solid #ffecb3;
+}
+
+.food-image {
+    height: 180px;
+    overflow: hidden;
+}
+
+.food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.food-item:hover .food-image img {
+    transform: scale(1.1);
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #5a4a42;
+}
+
+.food-info p {
+    color: #7a6a62;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.food-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.food-tag {
+    background: #fff9c4;
+    color: #ff9800;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* 记忆片段 */
+.memories-section {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.memories-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.memory-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+    background: #fffdf7;
+    border-radius: 15px;
+    border: 2px solid #ffecb3;
+    transition: all 0.3s;
+}
+
+.memory-item:hover {
+    transform: translateX(10px);
+    background: #fff9c4;
+}
+
+.memory-icon {
+    width: 60px;
+    height: 60px;
+    background: #fff9c4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9800;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.memory-text h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #5a4a42;
+}
+
+.memory-text p {
+    color: #7a6a62;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .hometown-overview {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hometown-image {
+        flex: none;
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .info-item {
+        justify-content: center;
+    }
+    
+    .feature-card {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .food-item {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .memory-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+/* 留言板页面样式 */
+.contact-section {
+    padding: 60px 0;
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-info h2, .contact-form h2 {
+    margin-bottom: 20px;
+    color: #5a4a42;
+}
+
+.contact-methods {
+    margin: 30px 0;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(255, 193, 7, 0.1);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: #fff9c4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9800;
+    font-size: 20px;
+}
+
+.contact-details h3 {
+    margin-bottom: 5px;
+    color: #5a4a42;
+}
+
+.contact-details p {
+    color: #7a6a62;
+}
+
+.social-contact h3 {
+    margin-bottom: 15px;
+    color: #5a4a42;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #5a4a42;
+    font-weight: 500;
+    box-shadow: 0 3px 10px rgba(255, 193, 7, 0.1);
+    transition: all 0.3s;
+}
+
+.social-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.2);
+}
+
+.social-btn.weibo { color: #e6162d; }
+.social-btn.github { color: #333; }
+.social-btn.instagram { color: #e4405f; }
+
+/* 表单样式 */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #5a4a42;
+    font-weight: 500;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ffecb3;
+    border-radius: 15px;
+    background: white;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #ffc107;
+}
+
+.submit-btn {
+    width: 100%;
+    justify-content: center;
+}
+
+/* 留言列表 */
+.messages-section {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+}
+
+.messages-list {
+    margin-top: 30px;
+}
+
+.message-item {
+    padding: 20px;
+    border-bottom: 1px solid #ffecb3;
+}
+
+.message-item:last-child {
+    border-bottom: none;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.message-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.message-author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-info h4 {
+    margin-bottom: 5px;
+    color: #5a4a42;
+}
+
+.message-date {
+    color: #7a6a62;
+    font-size: 14px;
+}
+
+.message-content p {
+    color: #7a6a62;
+    line-height: 1.6;
+}
+
+/* 可爱圆角按钮 */
+.cute-round-btn {
+    background: linear-gradient(135deg, #ffc107, #ffb300);
+    color: white;
+    padding: 16px 35px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cute-round-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.cute-round-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 193, 7, 0.5);
+    background: linear-gradient(135deg, #ffb300, #ff9800);
+}
+
+.cute-round-btn:hover::before {
+    left: 100%;
+}
+
+.cute-round-btn:active {
+    transform: translateY(-1px) scale(1.02);
+}
+/* 页脚 */
+
+.footer {
+    background-color: #5a4a42;
+    color: #ffecb3;
+    padding: 40px 0;
+    margin-top: 60px;
+    border-radius: 30px 30px 0 0;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.social-links a {
+    color: #ffecb3;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #ffc107;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        border-radius: 0 0 20px 20px;
+    }
+    
+    .nav.active {
+        display: flex;
+    }
+    
+    .nav li {
+        margin: 10px 0;
+    }
+    
+    .mobile-menu {
+        display: block;
+    }
+    
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .btn-group {
+        justify-content: center;
+    }
+    
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .about-image {
+        order: -1;
+    }
+    
+    .footer .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .contact-content {
+        flex-direction: column;
+    }
+    
+    .social-buttons {
+        justify-content: center;
+    }
+    
+    .skill-item, .hobby-item, .portfolio-item, .stat-item {
+        width: 100%;
+        max-width: 400px;
+    }
+}
